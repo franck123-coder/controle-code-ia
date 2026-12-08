@@ -1,7 +1,7 @@
 # mycode.py — version initiale (contient des défauts à trouver)
 
 
-def division(a: Number, b: Number) -> float:
+def division(a: number, b: number) -> float:
     """Divise a par b et retourne le résultat.
 
     Gère la division par zéro et valide les types basiques.
