@@ -15,7 +15,7 @@ def division(a, b) -> float:
     return a / b
 
 
-def factorielle(n: int) -> int:
+def factorielle(n) -> int:
     """Calcule la factorielle de n de manière itérative (recommandé en Python)
 
     ou récursive sécurisée.
