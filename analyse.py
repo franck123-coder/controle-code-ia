@@ -14,7 +14,7 @@ MODELES = ["gemini-flash-latest", "gemini-3.5-flash-lite"]
 # ✍️ EXERCICE 1 : remplace « À COMPLÉTER » par ta consigne pour Gemini.
 # Indique : son rôle, ce qu'il doit produire, la forme de la réponse, la langue.
 # Ne touche pas à la ligne {code} : c'est là que le code sera inséré.
-PROMPT = """À COMPLÉTER
+PROMPT = """je suis senior en revue de code python analyse le code ci-dessous et répond moi en francai avec 1) les bugs détecter, avec une explication du bug 2) proposer des correctifs
 
 Code à analyser :
 {code}
